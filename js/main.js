@@ -11,7 +11,7 @@ var logout = document.getElementById("logout");
 
 if (logout != null) {
     logout.addEventListener('click', function () {
-        location.href = "sgin.html"
+        location.href = "main.html"
         localStorage.removeItem("name")
     })
 }
@@ -40,7 +40,7 @@ function savedata() {
         par.classList.add("green");
         allarry.push(elemnt);
         localStorage.setItem("allarry", JSON.stringify(allarry));
-        window.location.href = "sgin.html";
+        window.location.href = "main.html";
     } else {
         par.innerText = "incoreect email";
         par.classList.add("red");
@@ -63,7 +63,7 @@ function checkperson() {
     if (emailsgin.value != "" && passsgin.value != "") {
         par.innerText = "";
         if (check()) {
-            location.href = "home.html";
+            location.href = "about.html";
         } else {
             par.innerText = " incorrect is email or password";
             par.classList.add("red");
